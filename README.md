@@ -133,7 +133,6 @@
       <td>✅</td>
       <td>买断</td>
     </tr>
-
     <tr>
       <td rowspan="2" align="center"><b>🤖 Android<br>TV</b></td>
       <td><a href="https://bmh.163.com/">网易爆米花</a></td>
@@ -155,7 +154,6 @@
       <td>✅</td>
       <td>免费</td>
     </tr>
-
     <tr>
       <td rowspan="2" align="center"><b>💻 Windows</b></td>
       <td><a href="https://www.xhys.pro/">小幻影视</a></td>
@@ -177,7 +175,6 @@
       <td>✅</td>
       <td>免费</td>
     </tr>
-
     <tr>
       <td rowspan="1" align="center"><b>🔗 Harmony<br>NEXT</b></td>
       <td><a href="https://www.harflix.com/">Harflix</a></td>
@@ -192,4 +189,4 @@
   </tbody>
 </table>
 
-<p><em>注：⚠️ 表示需要配合挂载工具（如 rclone/alist）使用。数据更新于 2025 年 12 月。</em></p>
+<p><em>注：⚠️ 表示需要配合挂载工具使用。数据更新于 2025 年 12 月。</em></p>
