@@ -7,11 +7,11 @@
 <table>
   <thead>
     <tr>
+      <th rowspan="2">所属平台</th>
       <th rowspan="2">软件名（点击下载）</th>
       <th colspan="4">网盘支持</th>
       <th rowspan="2">Webdav</th>
       <th rowspan="2">杜比视界</th>
-      <th colspan="4">多端支持</th>
       <th rowspan="2">价格</th>
     </tr>
     <tr>
@@ -19,14 +19,11 @@
       <th>123</th>
       <th>百度</th>
       <th>阿里</th>
-      <th>iOS</th>
-      <th>安卓</th>
-      <th>Win</th>
-      <th>鸿蒙</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td rowspan="11" align="center"><b>🍎 iOS<br>tvOS<br>macOS</b></td>
       <td><a href="https://firecore.com/infuse">Infuse</a></td>
       <td>❌</td>
       <td>❌</td>
@@ -34,10 +31,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>订阅/买断</td>
     </tr>
     <tr>
@@ -48,10 +41,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>免费/买断</td>
     </tr>
     <tr>
@@ -62,18 +51,10 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
       <td><a href="https://bmh.163.com/">网易爆米花</a></td>
-      <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
-      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
@@ -90,10 +71,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
@@ -104,10 +81,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
@@ -118,10 +91,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
@@ -132,10 +101,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
@@ -146,10 +111,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>免费/买断</td>
     </tr>
     <tr>
@@ -160,10 +121,6 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
     <tr>
@@ -174,13 +131,33 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
       <td>买断</td>
     </tr>
+
     <tr>
+      <td rowspan="2" align="center"><b>🤖 Android<br>TV</b></td>
+      <td><a href="https://bmh.163.com/">网易爆米花</a></td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>免费</td>
+    </tr>
+    <tr>
+      <td><a href="https://kodi.tv/">Kodi</a></td>
+      <td>⚠️</td>
+      <td>⚠️</td>
+      <td>⚠️</td>
+      <td>⚠️</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>免费</td>
+    </tr>
+
+    <tr>
+      <td rowspan="2" align="center"><b>💻 Windows</b></td>
       <td><a href="https://www.xhys.pro/">小幻影视</a></td>
       <td>❌</td>
       <td>❌</td>
@@ -188,20 +165,24 @@
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>✅</td>
-      <td>❌</td>
       <td>免费/订阅</td>
     </tr>
     <tr>
-      <td><a href="https://www.harflix.com/">Harflix</a></td>
-      <td>❌</td>
-      <td>❌</td>
-      <td>❌</td>
+      <td><a href="https://bmh.163.com/">网易爆米花</a></td>
       <td>❌</td>
       <td>❌</td>
       <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>免费</td>
+    </tr>
+
+    <tr>
+      <td rowspan="1" align="center"><b>🔗 Harmony<br>NEXT</b></td>
+      <td><a href="https://www.harflix.com/">Harflix</a></td>
+      <td>❌</td>
+      <td>❌</td>
       <td>❌</td>
       <td>❌</td>
       <td>❌</td>
@@ -211,4 +192,4 @@
   </tbody>
 </table>
 
-<p><em>注：数据更新于 2025 年 12 月。部分软件提供免费基础功能，进阶功能需付费解锁。</em></p>
+<p><em>注：⚠️ 表示需要配合挂载工具使用。数据更新于 2025 年 12 月。</em></p>
