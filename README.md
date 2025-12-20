@@ -23,7 +23,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="11" align="center"><b>🍎 iOS<br>tvOS<br>macOS</b></td>
+      <td rowspan="12" align="center"><b>🍎 iOS<br>tvOS<br>macOS</b></td>
       <td><a href="https://firecore.com/infuse">Infuse</a></td>
       <td>❌</td>
       <td>❌</td>
@@ -126,7 +126,7 @@
     <tr>
       <td><a href="https://apps.apple.com/cn/app/senplayer/id1635193029">SenPlayer</a></td>
       <td>✅</td>
-      <td>❌</td>
+      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
@@ -134,7 +134,18 @@
       <td>买断</td>
     </tr>
     <tr>
-      <td rowspan="2" align="center"><b>🤖 Android<br>TV</b></td>
+      <td><a href="https://apps.apple.com/cn/app/capyplayer/id6451433156">Capyplayer</a></td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✅</td>
+      <td>买断</td>
+    </tr>
+
+    <tr>
+      <td rowspan="4" align="center"><b>🤖 Android<br>TV</b></td>
       <td><a href="https://bmh.163.com/">网易爆米花</a></td>
       <td>❌</td>
       <td>❌</td>
@@ -143,6 +154,26 @@
       <td>✅</td>
       <td>✅</td>
       <td>免费</td>
+    </tr>
+    <tr>
+      <td><a href="https://zh.vidhub.tv/">VidHub</a></td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>免费/买断</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.capyplayer.com/">Capyplayer</a></td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>❌</td>
+      <td>✅</td>
+      <td>买断</td>
     </tr>
     <tr>
       <td><a href="https://kodi.tv/">Kodi</a></td>
@@ -154,6 +185,7 @@
       <td>✅</td>
       <td>免费</td>
     </tr>
+
     <tr>
       <td rowspan="2" align="center"><b>💻 Windows</b></td>
       <td><a href="https://www.xhys.pro/">小幻影视</a></td>
@@ -175,6 +207,7 @@
       <td>✅</td>
       <td>免费</td>
     </tr>
+
     <tr>
       <td rowspan="1" align="center"><b>🔗 Harmony<br>NEXT</b></td>
       <td><a href="https://www.harflix.com/">Harflix</a></td>
